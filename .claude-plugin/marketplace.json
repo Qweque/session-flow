@@ -1,0 +1,12 @@
+{
+  "name": "session-flow",
+  "owner": {
+    "name": "Qweque"
+  },
+  "plugins": [
+    {
+      "name": "session-flow",
+      "source": "./"
+    }
+  ]
+}

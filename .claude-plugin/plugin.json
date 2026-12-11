@@ -1,0 +1,10 @@
+{
+  "name": "session-flow",
+  "version": "0.7.1",
+  "description": "An optional in-app flow pane: each instruction is a root with AI-written notes on what was created or changed; clicking jumps, or opens the point inline where the chat cannot scroll, and habits tune the notes.",
+  "author": {
+    "name": "Qweque"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
